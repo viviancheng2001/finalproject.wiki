@@ -30,6 +30,8 @@ The app targets any company or business who wants to understand how their custom
 #### Experience
 [how will your users interact with this app?]
 The hospital can set up this app and let patients leave reviews at the end of their stay. It is a very simple process, as it can even be used by patients who don't understand English. They can input some comments into a textbox, and by clicking the "translate" button, the comment will automatically translate into English. Then, by clicking save, the comment + rating will appear on a separate screen, along with past reviews.
+
+If the hospital wants to check up on how they're doing in terms of providing service to patients, they can look through the current list that has already been submitted. They can see how many good/bad/neutral ratings there are (maybe by percentage???). By selecting the specific row in the table view cell, they can see what the customers wrote and at the bottom, there will be keywords associated with their own sentiments. For ex, if the patient wrote "The facility sucks", they will see "Needs improvement: Facility" written on the bottom.
 [Back to top ^](#)
 
 ---
@@ -78,7 +80,7 @@ _finishing a usable build_
 Creating most of the features for hospital/business use. Fixing minor errors, import SwiftyJson. Incorporating all APIS into app (Yandex Translate, Twinword Sentiment Analysis).
 #### Week 3
 * [goals for the week]
-Finishing up the Language picker, translating features (can show original or translated). Starting to make separate page(s) for the one that can be used personally.
+Finishing up the Language picker, translating features (can show original or translated). Starting to make separate page(s) for the one that can be used personally. Also, figuring out how to put in the keyword feature into the app (the sentiment analysis API can pick out important words and match them up with their sentiments)
 #### Week 4
 * [goals for the week, should be finishing all core features]
 Enhancing each feature, trying to finish most code.
