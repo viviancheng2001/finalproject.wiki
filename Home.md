@@ -73,7 +73,7 @@ Sign up, log in
 #### Week 1
 _planing your app_
 * [goals for the week]
-Wireframing some pages (Ninjamock?), listing all the features and getting a big picture of the app. Starting to create app.
+Wireframing some pages , listing all the features and getting a big picture of the app. Starting to create app.
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
